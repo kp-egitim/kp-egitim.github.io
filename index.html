@@ -34,7 +34,7 @@ input:focus-visible,button:focus-visible{outline:3px solid #7FC7A8;outline-offse
 <script>
 /* Uygulama d/ klasöründe AES-GCM ile kilitli durur. Kod bağlantının # işaretinden sonrasında gelir; tarayıcı bu bölümü sunucuya göndermez. */
 (function(){
-  var DOSYA = 'd/93bcde53c22be7a1ead8f727.bin', BOY = 3215856, AD = 'kp_kod', $ = function(i){ return document.getElementById(i); };
+  var DOSYA = 'd/a409f164901b5451dd33d65c.bin', BOY = 3216273, AD = 'kp_kod', $ = function(i){ return document.getElementById(i); };
   var sade = function(s){ return String(s).toUpperCase().replace(/[^A-Z0-9]/g, ''); };
   function goster(i){ ['yk', 'kf', 'hk'].forEach(function(x){ $(x).hidden = x !== i; }); }
   function oku(){ try{ return localStorage.getItem(AD) || ''; }catch(e){ return ''; } }
