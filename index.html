@@ -19,7 +19,7 @@ input{border:1.5px solid #CBD8E3;background:#fff;color:inherit;text-align:center
 button{border:0;background:#17734E;color:#fff;font-weight:800;cursor:pointer}
 input:focus-visible,button:focus-visible{outline:3px solid #7FC7A8;outline-offset:2px}
 .cubuk{height:8px;border-radius:8px;background:#D5E1EB;overflow:hidden}
-.cubuk i{display:block;height:100%;width:4%;background:#1E9E6A;border-radius:8px}
+.cubuk i{display:block;height:100%;width:4%;background:#168256;border-radius:8px}
 #ht{color:#B3261E;margin:10px 0 0}
 #ht:empty{display:none}
 @media (prefers-color-scheme:dark){body{background:#0F161C;color:#E9F0F5}p{color:#9DB0BE}input{background:#18222B;border-color:#33434F}.cubuk{background:#26343F}#ht{color:#FF9C94}}
@@ -34,7 +34,7 @@ input:focus-visible,button:focus-visible{outline:3px solid #7FC7A8;outline-offse
 <script>
 /* Uygulama d/ klasöründe AES-GCM ile kilitli durur. Kod bağlantının # işaretinden sonrasında gelir; tarayıcı bu bölümü sunucuya göndermez. */
 (function(){
-  var DOSYA = 'd/f7c888920db0baeac25d25cd.bin', BOY = 3244081, AD = 'kp_kod', $ = function(i){ return document.getElementById(i); };
+  var DOSYA = 'd/57a1d76c5270d7228faa0947.bin', BOY = 3246277, AD = 'kp_kod', $ = function(i){ return document.getElementById(i); };
   var sade = function(s){ return String(s).toUpperCase().replace(/[^A-Z0-9]/g, ''); };
   function goster(i){ ['yk', 'kf', 'hk'].forEach(function(x){ $(x).hidden = x !== i; }); }
   function oku(){ try{ return localStorage.getItem(AD) || ''; }catch(e){ return ''; } }
