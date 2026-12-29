@@ -34,7 +34,7 @@ input:focus-visible,button:focus-visible{outline:3px solid #7FC7A8;outline-offse
 <script>
 /* Uygulama d/ klasöründe AES-GCM ile kilitli durur. Kod bağlantının # işaretinden sonrasında gelir; tarayıcı bu bölümü sunucuya göndermez. */
 (function(){
-  var DOSYA = 'd/a409f164901b5451dd33d65c.bin', BOY = 3216273, AD = 'kp_kod', $ = function(i){ return document.getElementById(i); };
+  var DOSYA = 'd/f7c888920db0baeac25d25cd.bin', BOY = 3244081, AD = 'kp_kod', $ = function(i){ return document.getElementById(i); };
   var sade = function(s){ return String(s).toUpperCase().replace(/[^A-Z0-9]/g, ''); };
   function goster(i){ ['yk', 'kf', 'hk'].forEach(function(x){ $(x).hidden = x !== i; }); }
   function oku(){ try{ return localStorage.getItem(AD) || ''; }catch(e){ return ''; } }
@@ -57,8 +57,9 @@ input:focus-visible,button:focus-visible{outline:3px solid #7FC7A8;outline-offse
     try{ localStorage.setItem(AD, kod); }catch(e){}
     document.open(); document.write(t); document.close();
   }
-  var h = location.hash.slice(1), m = /^k=([A-Za-z0-9-]+)/.exec(h), kod = m ? sade(m[1]) : oku();
-  if (m) history.replaceState(null, '', location.pathname + location.search);
+  var h = location.hash.slice(1), m = /(?:^|&)k=([A-Za-z0-9-]+)/.exec(h), kod = m ? sade(m[1]) : oku();
+  /* sayfa adı kalır (yenileyince aynı yer açılır); ana ekran simgesinden gelince baştan başlar */
+  if (m) history.replaceState(null, '', location.pathname + location.search + (m.index && navigator.standalone !== true ? '#' + h.slice(0, m.index) : ''));
   $('kf').onsubmit = function(e){ e.preventDefault(); var s = $('kd').value, x = /[#?&]?k=([A-Za-z0-9-]+)/.exec(s), v = sade(x ? x[1] : s); if (v) ac(kod = v, true); };
   $('yd').onclick = function(){ kod ? ac(kod) : sor(); };
   addEventListener('hashchange', function y(){ var q = /^#k=([A-Za-z0-9-]+)/.exec(location.hash); if (q) location.reload(); });
